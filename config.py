@@ -1,1 +1,1 @@
-BOT_TOKEN = "7351343905:AAFHtiaErPFOvGVDSa73HI2zszjPdoDI-kw"
+BOT_TOKEN = "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
